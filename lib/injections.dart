@@ -14,4 +14,5 @@ void setupServiceLocator() {
   getIt.registerSingleton<MovieCubit>(
     MovieCubit(repository: getIt<MovieRepository>()),
   );
+  
 }

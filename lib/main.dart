@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:tentwenty_task/core/theme/text_theme.dart';
-import 'package:tentwenty_task/features/dashboard/dashborad.dart';
 import 'package:tentwenty_task/features/watch/presentation/bloc/movie/cubit.dart';
 import 'package:tentwenty_task/injections.dart';
 
@@ -30,10 +29,8 @@ class MyApp extends StatelessWidget {
               textTheme: textTheme,
               colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
             ),
-            home: Dashboard(),
           ),
         );
-
       },
     );
   }

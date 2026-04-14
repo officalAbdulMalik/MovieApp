@@ -11,11 +11,9 @@ class Dashboard extends StatelessWidget {
   final ValueNotifier _currentIndex = ValueNotifier(1);
 
   final List<Widget> _pages = [
-    Container(),
     WatchView(),
     Container(),
     Container(),
-    
   ];
 
   @override
